@@ -4,11 +4,13 @@ Night blue and ember gold. A theme for [Omarchy](https://omarchy.org). An Omakor
 
 ## Wallpapers
 
-Four heroes nobody has met yet. All four come with the theme. Click one to see it full size.
+Four heroes nobody has met yet. All four come with the theme. Want only the picture? Click one to get it on our website, [Kaleidoscope](https://kaleidoscope.omakore.org/), for any computer or phone.
+
+<a href="https://kaleidoscope.omakore.org/"><img src="thumbnails/kaleidoscope.jpg" width="100%" alt="Kaleidoscope by Omakore"></a>
 
 <table>
-<tr><td width="50%" align="center"><a href="backgrounds/1-night-keeper-the-city.jpg"><img src="thumbnails/1-night-keeper-the-city.jpg" alt="Night Keeper, The City"></a><br><strong>Night Keeper, The City</strong><br><sub>The city sleeps because he does not.</sub></td><td width="50%" align="center"><a href="backgrounds/2-ember-gaze.jpg"><img src="thumbnails/2-ember-gaze.jpg" alt="Ember Gaze"></a><br><strong>Ember Gaze</strong><br><sub>The Spartan who burns what he looks at.</sub></td></tr>
-<tr><td width="50%" align="center"><a href="backgrounds/3-star-weaver.jpg"><img src="thumbnails/3-star-weaver.jpg" alt="Star Weaver"></a><br><strong>Star Weaver</strong><br><sub>She wears a galaxy as a cloak.</sub></td><td width="50%" align="center"><a href="backgrounds/4-world-keeper.jpg"><img src="thumbnails/4-world-keeper.jpg" alt="World Keeper"></a><br><strong>World Keeper</strong><br><sub>A giant of stone, guarding one small world.</sub></td></tr>
+<tr><td width="50%" align="center"><a href="https://kaleidoscope.omakore.org/#heroes-of-the-kore-night-keeper-the-city"><img src="thumbnails/1-night-keeper-the-city.jpg" alt="Night Keeper, The City"></a><br><strong>Night Keeper, The City</strong><br><sub>The city sleeps because he does not.</sub><br><a href="https://kaleidoscope.omakore.org/#heroes-of-the-kore-night-keeper-the-city"><strong>Get it on Kaleidoscope</strong></a></td><td width="50%" align="center"><a href="https://kaleidoscope.omakore.org/#heroes-of-the-kore-ember-gaze"><img src="thumbnails/2-ember-gaze.jpg" alt="Ember Gaze"></a><br><strong>Ember Gaze</strong><br><sub>The Spartan who burns what he looks at.</sub><br><a href="https://kaleidoscope.omakore.org/#heroes-of-the-kore-ember-gaze"><strong>Get it on Kaleidoscope</strong></a></td></tr>
+<tr><td width="50%" align="center"><a href="https://kaleidoscope.omakore.org/#heroes-of-the-kore-star-weaver"><img src="thumbnails/3-star-weaver.jpg" alt="Star Weaver"></a><br><strong>Star Weaver</strong><br><sub>She wears a galaxy as a cloak.</sub><br><a href="https://kaleidoscope.omakore.org/#heroes-of-the-kore-star-weaver"><strong>Get it on Kaleidoscope</strong></a></td><td width="50%" align="center"><a href="https://kaleidoscope.omakore.org/#heroes-of-the-kore-world-keeper"><img src="thumbnails/4-world-keeper.jpg" alt="World Keeper"></a><br><strong>World Keeper</strong><br><sub>A giant of stone, guarding one small world.</sub><br><a href="https://kaleidoscope.omakore.org/#heroes-of-the-kore-world-keeper"><strong>Get it on Kaleidoscope</strong></a></td></tr>
 </table>
 
 ## On the desktop
